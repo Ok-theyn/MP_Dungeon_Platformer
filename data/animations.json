@@ -1,0 +1,1566 @@
+{
+ "PoleTrap": {
+  "hidden": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending": {
+   "frames": [
+    1,
+    2,
+    3
+   ],
+   "rate": 1.0,
+   "loop": false
+  },
+  "extended": {
+   "frames": [
+    4
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "hiding": {
+   "frames": [
+    3,
+    2,
+    1
+   ],
+   "rate": 0.5333333333333333,
+   "loop": false
+  }
+ },
+ "ProjectileLauncherTrap": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "firing": {
+   "frames": [
+    1,
+    2,
+    3
+   ],
+   "rate": 0.5,
+   "loop": false
+  },
+  "readying": {
+   "frames": [
+    3,
+    2,
+    1
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  }
+ },
+ "SideBeamTrap": {
+  "hidden": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending": {
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rate": 1.0,
+   "loop": false
+  },
+  "extended": {
+   "frames": [
+    5
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "hiding": {
+   "frames": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "rate": 0.5333333333333333,
+   "loop": false
+  }
+ },
+ "PressurePlate": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "pressed": {
+   "frames": [
+    1
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "HammerTrap": {
+  "hidden": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending right": {
+   "frames": [
+    5,
+    4
+   ],
+   "rate": 0.5,
+   "loop": false
+  },
+  "extending left": {
+   "frames": [
+    1,
+    2
+   ],
+   "rate": 0.5,
+   "loop": false
+  },
+  "extended": {
+   "frames": [
+    3
+   ],
+   "rate": 0.016666666666666666,
+   "loop": false
+  },
+  "hiding right": {
+   "frames": [
+    2,
+    1
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "hiding left": {
+   "frames": [
+    4,
+    5
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  }
+ },
+ "SteelJumpPad": {
+  "hidden": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending": {
+   "frames": [
+    1,
+    2
+   ],
+   "rate": 1.0,
+   "loop": false
+  },
+  "extended": {
+   "frames": [
+    3
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "hiding": {
+   "frames": [
+    2,
+    1
+   ],
+   "rate": 0.3333333333333333,
+   "loop": false
+  }
+ },
+ "BeamTrap": {
+  "hidden": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending": {
+   "frames": [
+    1,
+    2,
+    3
+   ],
+   "rate": 0.5,
+   "loop": false
+  },
+  "extended": {
+   "frames": [
+    4
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "hiding": {
+   "frames": [
+    3,
+    2,
+    1
+   ],
+   "rate": 0.26666666666666666,
+   "loop": false
+  }
+ },
+ "PrimitiveStart": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "Torch": {
+  "neutral": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  }
+ },
+ "AntiqueEnd": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "AntiqueStart": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "PrimitiveWindChime": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  }
+ },
+ "PrimitiveEnd": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "Totem": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  }
+ },
+ "PrimitiveMemorial": {
+  "neutral": {
+   "frames": [
+    0
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  }
+ },
+ "Character": {
+  "standing": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "running": {
+   "frames": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "jump 1 launch": {
+   "frames": [
+    20,
+    21
+   ],
+   "rate": 0.26666666666666666,
+   "loop": false
+  },
+  "jump 1 up": {
+   "frames": [
+    22
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "jump 1 mid": {
+   "frames": [
+    23
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "jump 1 down": {
+   "frames": [
+    24
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "jump 1 land": {
+   "frames": [
+    25
+   ],
+   "rate": 0.13333333333333333,
+   "loop": false
+  },
+  "jump 1 up grabbing": {
+   "frames": [
+    26
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "jump 1 mid grabbing": {
+   "frames": [
+    27
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "jump 1 down grabbing": {
+   "frames": [
+    28
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "planted": {
+   "frames": [
+    30,
+    30,
+    30,
+    30,
+    31,
+    32
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "planted writhing": {
+   "frames": [
+    32,
+    32,
+    32,
+    33,
+    34,
+    34,
+    33
+   ],
+   "rate": 0.08333333333333333,
+   "loop": true
+  },
+  "planted fall off 1": {
+   "frames": [
+    32
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "planted fall off 2": {
+   "frames": [
+    35
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "planted fall off 3": {
+   "frames": [
+    36
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "planted fall off 4": {
+   "frames": [
+    37
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "recovering": {
+   "frames": [
+    60,
+    60,
+    61,
+    62,
+    62,
+    62,
+    62,
+    63
+   ],
+   "rate": 0.13333333333333333,
+   "loop": true
+  },
+  "writhing standing": {
+   "frames": [
+    40,
+    40,
+    41,
+    42,
+    42,
+    42,
+    42,
+    41
+   ],
+   "rate": 0.13333333333333333,
+   "loop": true
+  },
+  "writhing kneeling": {
+   "frames": [
+    45,
+    45,
+    45,
+    45,
+    44,
+    43,
+    43,
+    44
+   ],
+   "rate": 0.13333333333333333,
+   "loop": true
+  },
+  "writhing kneeling still": {
+   "frames": [
+    45
+   ],
+   "rate": 0.016666666666666666,
+   "loop": true
+  },
+  "writhing lying knees": {
+   "frames": [
+    70
+   ],
+   "rate": 0.016666666666666666,
+   "loop": true
+  },
+  "writhing lying knees-left": {
+   "frames": [
+    71
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying left-knees": {
+   "frames": [
+    71
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying left": {
+   "frames": [
+    72
+   ],
+   "rate": 0.016666666666666666,
+   "loop": true
+  },
+  "writhing lying back-left": {
+   "frames": [
+    73
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying left-back": {
+   "frames": [
+    73
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying back": {
+   "frames": [
+    74
+   ],
+   "rate": 0.016666666666666666,
+   "loop": true
+  },
+  "writhing lying back-right": {
+   "frames": [
+    75
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying right-back": {
+   "frames": [
+    75
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying right": {
+   "frames": [
+    76
+   ],
+   "rate": 0.016666666666666666,
+   "loop": true
+  },
+  "writhing lying knees-right": {
+   "frames": [
+    77
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "writhing lying right-knees": {
+   "frames": [
+    77
+   ],
+   "rate": 0.05,
+   "loop": true
+  },
+  "pained standing": {
+   "frames": [
+    4,
+    4,
+    4,
+    4,
+    5,
+    6,
+    6,
+    5
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "to crouch": {
+   "frames": [
+    4,
+    5
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "from crouch": {
+   "frames": [
+    5,
+    4
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "to crouch 1": {
+   "frames": [
+    66
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "to crouch 2": {
+   "frames": [
+    65,
+    64
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "from crouch 1": {
+   "frames": [
+    64,
+    65
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "from crouch 2": {
+   "frames": [
+    66
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "crouching": {
+   "frames": [
+    50
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "hard fall": {
+   "frames": [
+    50
+   ],
+   "rate": 0.03333333333333333,
+   "loop": false
+  },
+  "rolling forward": {
+   "frames": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "rate": 0.2,
+   "loop": false
+  },
+  "rolling backward": {
+   "frames": [
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51
+   ],
+   "rate": 0.2,
+   "loop": false
+  },
+  "falling backward lowhit": {
+   "frames": [
+    80
+   ],
+   "rate": 0.08333333333333333,
+   "loop": true
+  },
+  "falling backward fast": {
+   "frames": [
+    81
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling backward medium": {
+   "frames": [
+    82
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling backward slow": {
+   "frames": [
+    83
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling backward down": {
+   "frames": [
+    84
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling forward lowhit": {
+   "frames": [
+    85
+   ],
+   "rate": 0.08333333333333333,
+   "loop": true
+  },
+  "falling forward fast": {
+   "frames": [
+    86
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling forward medium": {
+   "frames": [
+    87
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling forward slow": {
+   "frames": [
+    88
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "falling forward down": {
+   "frames": [
+    89
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "lying back": {
+   "frames": [
+    90
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "lying back rising 1": {
+   "frames": [
+    91,
+    92
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying back rising 2": {
+   "frames": [
+    93
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying back rising 3": {
+   "frames": [
+    94
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying front": {
+   "frames": [
+    150
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "lying front rising 1": {
+   "frames": [
+    151,
+    152
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying front rising 2": {
+   "frames": [
+    153
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying front rising 3": {
+   "frames": [
+    154
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "lying front rising 4": {
+   "frames": [
+    155
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "hanging": {
+   "frames": [
+    100
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "climbing 1": {
+   "frames": [
+    100
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 2": {
+   "frames": [
+    101
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 3": {
+   "frames": [
+    102
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 4": {
+   "frames": [
+    103
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 5": {
+   "frames": [
+    104
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "hanging 5": {
+   "frames": [
+    104
+   ],
+   "rate": 0.08333333333333333,
+   "loop": true
+  },
+  "climbing 6": {
+   "frames": [
+    105
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 7": {
+   "frames": [
+    106
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing 8": {
+   "frames": [
+    107
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 1": {
+   "frames": [
+    107
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 2": {
+   "frames": [
+    106
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 3": {
+   "frames": [
+    105
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 4": {
+   "frames": [
+    104
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 5": {
+   "frames": [
+    103
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 6": {
+   "frames": [
+    102
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 7": {
+   "frames": [
+    101
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "climbing down 8": {
+   "frames": [
+    100
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "balancing": {
+   "frames": [
+    110
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "balancing walking": {
+   "frames": [
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+   ],
+   "rate": 0.16666666666666666,
+   "loop": true
+  },
+  "pole clinging": {
+   "frames": [
+    120
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "pole climbing 1": {
+   "frames": [
+    120
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing 2": {
+   "frames": [
+    121
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing 3": {
+   "frames": [
+    122
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing 4": {
+   "frames": [
+    123
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing 5": {
+   "frames": [
+    124
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing 6": {
+   "frames": [
+    125
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole sliding": {
+   "frames": [
+    122
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole switch": {
+   "frames": [
+    126
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole switched": {
+   "frames": [
+    126
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing up 1": {
+   "frames": [
+    120
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing up 2": {
+   "frames": [
+    123
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing up 3": {
+   "frames": [
+    127
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  },
+  "pole climbing up 4": {
+   "frames": [
+    128
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing up 5": {
+   "frames": [
+    129
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing down 1": {
+   "frames": [
+    129
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing down 2": {
+   "frames": [
+    128
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing down 3": {
+   "frames": [
+    127
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  },
+  "pole climbing down 4": {
+   "frames": [
+    123
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole climbing down 5": {
+   "frames": [
+    120
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "pole sliding down": {
+   "frames": [
+    121
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam hanging": {
+   "frames": [
+    130
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "beam climbing 1": {
+   "frames": [
+    130
+   ],
+   "rate": 0.3333333333333333,
+   "loop": false
+  },
+  "beam climbing 2": {
+   "frames": [
+    131
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing 3": {
+   "frames": [
+    132
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing 4": {
+   "frames": [
+    133
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing 5": {
+   "frames": [
+    134
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  },
+  "beam climbing 6": {
+   "frames": [
+    135
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing 7": {
+   "frames": [
+    136
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing 8": {
+   "frames": [
+    137
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing 9": {
+   "frames": [
+    138
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing 10": {
+   "frames": [
+    139
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 1": {
+   "frames": [
+    139
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 2": {
+   "frames": [
+    138
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 3": {
+   "frames": [
+    137
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 4": {
+   "frames": [
+    136
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 5": {
+   "frames": [
+    135
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "beam climbing down 6": {
+   "frames": [
+    134
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  },
+  "beam climbing down 7": {
+   "frames": [
+    133
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing down 8": {
+   "frames": [
+    132
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing down 9": {
+   "frames": [
+    131
+   ],
+   "rate": 0.25,
+   "loop": false
+  },
+  "beam climbing down 10": {
+   "frames": [
+    130
+   ],
+   "rate": 0.3333333333333333,
+   "loop": false
+  },
+  "sidebeam climbing 1": {
+   "frames": [
+    120
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing 2": {
+   "frames": [
+    123
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing 3": {
+   "frames": [
+    127
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing 4": {
+   "frames": [
+    128
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing 5": {
+   "frames": [
+    129
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing down 1": {
+   "frames": [
+    129
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing down 2": {
+   "frames": [
+    128
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing down 3": {
+   "frames": [
+    127
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing down 4": {
+   "frames": [
+    123
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam climbing down 5": {
+   "frames": [
+    120
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam fall off 1": {
+   "frames": [
+    140
+   ],
+   "rate": 0.08333333333333333,
+   "loop": false
+  },
+  "sidebeam fall off 2": {
+   "frames": [
+    141
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam fall off 3": {
+   "frames": [
+    142
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "sidebeam fall off 4": {
+   "frames": [
+    143
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "side standing": {
+   "frames": [
+    144
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "side stepping 1": {
+   "frames": [
+    144
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "side stepping 2": {
+   "frames": [
+    145
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "side stepping 3": {
+   "frames": [
+    146
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "side stepping 4": {
+   "frames": [
+    147
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "start standing": {
+   "frames": [
+    144
+   ],
+   "rate": 0.016666666666666666,
+   "loop": false
+  },
+  "end standing": {
+   "frames": [
+    9
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "DropTile": {
+  "raised": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "dropped": {
+   "frames": [
+    2
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "raising": {
+   "frames": [
+    1
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "predrop": {
+   "frames": [
+    3,
+    0,
+    0,
+    0
+   ],
+   "rate": 0.16666666666666666,
+   "loop": false
+  },
+  "dropping": {
+   "frames": [
+    1
+   ],
+   "rate": 1.0,
+   "loop": false
+  }
+ },
+ "HidingTile": {
+  "extended": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "hidden": {
+   "frames": [
+    5
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "extending": {
+   "frames": [
+    4,
+    3,
+    2,
+    1
+   ],
+   "rate": 1.0,
+   "loop": false
+  },
+  "hiding": {
+   "frames": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rate": 1.0,
+   "loop": false
+  }
+ },
+ "ThickDoor": {
+  "0": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "1": {
+   "frames": [
+    1
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "2": {
+   "frames": [
+    2
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "3": {
+   "frames": [
+    3
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "4": {
+   "frames": [
+    4
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "5": {
+   "frames": [
+    5
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "6": {
+   "frames": [
+    6
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "7": {
+   "frames": [
+    7
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "8": {
+   "frames": [
+    8
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "9": {
+   "frames": [
+    9
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ },
+ "MetalElevatorTile": {
+  "0": {
+   "frames": [
+    0
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "1": {
+   "frames": [
+    1
+   ],
+   "rate": 0.0,
+   "loop": true
+  },
+  "2": {
+   "frames": [
+    2
+   ],
+   "rate": 0.0,
+   "loop": true
+  }
+ }
+}

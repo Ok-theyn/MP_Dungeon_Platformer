@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+	<size x="100" y="13"></size>
+	<definitions>
+		<definition name="starts/primitive" type="start">S</definition>
+		<definition name="ends/primitive" type="end">E</definition>
+		<definition name="tiles/thickStoneTile" type="tile">#</definition>
+		<definition name="tiles/halfThickStoneTile" type="tile">,</definition>
+		<definition name="tiles/halfThickStoneTile" type="tile" offsety="-64">'</definition>
+		<definition name="tiles/redStoneTile" type="tile">=</definition>
+		<definition name="tiles/hidingTile" type="tile" offsety="-64">*</definition>
+		<definition name="tiles/hidingTile" type="tile" offsety="-64" initialdelay="90">%</definition>
+		<definition name="traps/beamTrap" type="trap">_</definition>
+		<definition name="traps/staticBeam" type="trap">-</definition>
+		<definition name="traps/staticPole" type="trap">|</definition>
+		<definition name="traps/poleTrap" type="trap">^</definition>
+		<definition name="traps/sideBeamTrap" type="trap">(</definition>
+		<definition name="traps/projectileLauncher" type="trap" triggered="2">{</definition>
+		<definition name="traps/pressurePlate" type="trap" triggers="2">2</definition>
+		<definition name="traps/pressurePlate" type="trap" triggers="1">1</definition>
+		<definition name="tiles/thickDoor" type="tile" triggered="1">A</definition>
+		<definition name="traps/steelJumpPad" type="trap">j</definition>
+		<definition name="traps/staticSideBeam" type="trap">o</definition>
+		<definition name="tiles/metalElevator" type="tile">!</definition>
+		<definition name="tiles/dropTile" type="tile">v</definition>
+		<definition name="traps/hammerTrap" type="trap">H</definition>
+	</definitions>
+	<nextmap>1</nextmap>
+	<map>
+####################################################################################################
+#                                                            #                                     #
+#                --#####=                                    #                                     #
+#               ---#####=                                    #                                     #
+#                      #=                                    #                                     #
+#            --------#####--- ||     _#                      #                                     #
+#                             |||| --##===                   #                                     #
+#         #'                  ||         =  ||ooo||###       #                                     #
+#        ,,,   H            ^ ||       o ===||   ||  #----   #                                     #
+#=-   == ###--###v  ###    ##### * % *      || _ ||          #                                     #
+#^S2E{#=        #         |                 |======v         #                                     #
+#######= (#,,,  A 1       ||                |        ||||||||#                                     #
+####################################################################################################
+	</map>
+	<background>
+		<tileset>backgrounds/redWall</tileset>
+		<definitions>
+			<definition value="0">#</definition>
+			<definition value="1">1</definition>
+			<definition value="2">2</definition>
+			<definition value="3">3</definition>
+			<definition value="4">b</definition>
+			<definition value="5">L</definition>
+			<definition value="6">S</definition>
+			<definition value="7">h</definition>
+			<definition value="8">H</definition>
+			<definition value="9">E</definition>
+			<definition value="10">4</definition>
+			<definition value="11">5</definition>
+			<definition value="12">6</definition>
+			<definition value="13">7</definition>
+			<definition value="14">m</definition>
+			<definition value="15">B</definition>
+			<definition value="16">U</definition>
+			<definition value="0" elementName="backgroundElements/torch">'</definition>
+			<definition value="0" elementName="backgroundElements/totem">|</definition>
+			<definition value="0" elementName="backgroundElements/primitiveWindChime">"</definition>
+			<definition value="0" elementName="backgroundElements/primitiveMemorial">X</definition>
+		</definitions>
+		<map>
+####################################################################################################
+###################'123'############################################################################
+####################################################################################################
+####################################################################################################
+#########################'##########################################################################
+####################################################################################################
+##########'#########################################'###############################################
+####################################################################################################
+#|####'S#######'####E'"####XH'######################################################################
+##############################################'L'###################################################
+##'m'###############################################################################################
+####################################################################################################
+####################################################################################################
+		</map>
+	</background>
+</data>

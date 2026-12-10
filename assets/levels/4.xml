@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+	<size x="24" y="16"></size>
+	<definitions>
+		<definition name="starts/primitive" type="start">S</definition>
+		<definition name="ends/primitive" type="end">E</definition>
+		<definition name="tiles/thickStoneTile" type="tile">#</definition>
+		<definition name="tiles/redStoneTile" type="tile">=</definition>
+		<definition name="traps/staticPole" type="trap">|</definition>
+		<definition name="traps/staticBeam" type="trap">-</definition>
+		<definition name="tiles/halfThickStoneTile" type="tile">,</definition>
+		<definition name="tiles/halfThickStoneTile" type="tile" offsety="-64">'</definition>
+		<definition name="traps/staticSideBeam" type="trap">o</definition>
+	</definitions>
+	<nextmap>5</nextmap>
+	<map>
+########################
+#               ##E    #
+#               ##===||#
+#|| oo o =###        ||#
+#||       ===--------###
+#||                    #
+###=======--ooo--===  =#
+###                   =#
+#           ====  =====#
+#= ----####            #
+#=               ,,,,  #
+###-----=====    ####||#
+#                ####||#
+#---###|ooo=###      ||#
+#S -###|    ###---|||###
+########################
+	</map>
+	<background>
+		<tileset>backgrounds/redWall</tileset>
+		<definitions>
+			<definition value="0">#</definition>
+		</definitions>
+		<map>
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+########################
+		</map>
+	</background>
+</data>
